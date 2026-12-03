@@ -1,4 +1,4 @@
-//lab updated as of 23.10
+//clarifications: i used ai to learn the SingleChildScrollView
 import 'package:flutter/material.dart';
 
 void main() {
