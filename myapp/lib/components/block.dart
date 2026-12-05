@@ -11,7 +11,6 @@ class Block extends StatelessWidget {
   final String title;
   final String image;
   final Color colour;
-  final int number;
   @override
   Widget build(BuildContext context) {
     return Container(

@@ -1,5 +1,6 @@
 import "package:flutter/material.dart";
-import 'package:myapp/block.dart';
+import 'package:myapp/components/block.dart';
+import 'package:myapp/components/mood_selector.dart';
 
 class HomePage extends StatelessWidget{
   final bool isDarkMode;
@@ -39,12 +40,13 @@ class HomePage extends StatelessWidget{
             ClipOval(
               child: Image.asset(
                 'assets/images/Garfield-Circle-Badge.webp',
-                width: 200,
-                height: 200,
+                width: 140,
+                height: 140,
                 fit: BoxFit.contain,
               ),
             ),
-            const SizedBox(height: 10),
+            const SizedBox(height: 6),
+            
             const Text(
               "Garfield",
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 30),
@@ -70,7 +72,25 @@ class HomePage extends StatelessWidget{
                 ],
               ),
             ),
-            const SizedBox(height: 40),
+            const SizedBox(height:4),
+
+            const Text(
+              "Garfield's Mood",
+              style: TextStyle(
+                fontSize:12,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+            const SizedBox(height: 18),
+
+            //Mood selector
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20),
+              child: MoodSelector(),
+            ),
+            const SizedBox(height: 20),
+
+            //character Blocks
             const Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               child: Row(
